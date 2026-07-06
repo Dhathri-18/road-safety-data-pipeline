@@ -29,6 +29,35 @@ road-safety-data-pipeline/
 │── readFromPubSub.py
 │── upload_csv_periodic.py
 
+## Architecture
+
+CSV Dataset
+      │
+      ▼
+Google Cloud Storage
+      │
+      ▼
+Pub/Sub
+      │
+      ▼
+Apache Beam / Dataflow
+      │
+      ▼
+BigQuery
+      │
+      ▼
+Looker Studio Dashboard
+
+## Dataset
+
+New Zealand Road Crash Dataset containing information such as:
+- Crash severity
+- Fatalities
+- Injuries
+- Road conditions
+- Vehicle details
+- Location data
+
 ## Team Project
 This project was developed collaboratively as part of the Revature Data Engineering training program.
 
